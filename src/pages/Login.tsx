@@ -216,9 +216,6 @@ export default function Login() {
   {t("fullBrand")} • MALAI 2.0 • {t("prototype")}
 </div>
 
-<div className="developer-footer">
-  Developed by Aakash P
-</div>
     </main>
   );
 }
